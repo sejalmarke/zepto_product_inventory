@@ -5,25 +5,21 @@ Zepto Product Inventory – Database Management Project
 A simple and clean inventory management system designed to simulate how quick-commerce companies like Zepto, Blinkit, BigBasket manage their product database.
 This project helps to understand how to design and manage a real inventory system using SQL / Microsoft Access.
 
- Project Overview
-
+📖 Project Overview
 The Zepto Product Inventory System stores and manages all information related to products, including:
-
 -Product Name
 -Category
 -Stock Quantity
 -Price
 -Supplier
-
 Status (In-Stock / Low-Stock / Out-of-Stock)
-
 The project includes CRUD operations (Create, Read, Update, Delete) and a sample query to analyze inventory.
 
-   FEATURES
+
+  📈 FEATURES
 ✅ 1. Product Master Table
 
 Contains clean and structured fields:
-
 -Product ID
 -Product Name
 -Product Category
@@ -49,20 +45,20 @@ Contains clean and structured fields:
 ✅ 4. SQL Query Included
 
 Example:
-
 SELECT ProductName, Category, Quantity
 FROM ProductInventory
 WHERE Quantity < 10;
 This helps in identifying low-stock items.
 
-🧠 Skills Demonstrated
 
+🧠 Skills Demonstrated
 Database Design
 SQL Queries
 Data Normalization
 CRUD Operations
 Data Cleaning & Validation
 Real-world inventory workflow understanding
+
 
 📊 ER Diagram (Simple Schema)
 ProductInventory
@@ -75,11 +71,13 @@ Price
 Supplier
 AddedDate
 
+
 📁 Project Structure
 📦 Zepto_Product_Inventory
  ┣ 📄 README.md
  ┣ 📄 product_inventory.xlsv 
  ┣ 📄 product_inventory.csv    
+
 
 
 🙋‍♀️ Author
